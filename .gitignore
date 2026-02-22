@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Model files (DON'T upload)
+*.pkl
+*.pk
+
+# OS
+.DS_Store
+Thumbs.db
